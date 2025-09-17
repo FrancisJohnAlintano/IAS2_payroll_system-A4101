@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net" modified="2024-01-23T03:11:49.193Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" etag="_8aLzWyS_TS0npuHKBFj" version="22.1.21" type="github">
+  <diagram name="Page-1" id="X6h1RctOrRtwjr6b0brZ">
+    <mxGraphModel dx="683" dy="390" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_kLbvCBxBRiIv4xkO60t-2" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry width="850" height="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="_kLbvCBxBRiIv4xkO60t-4" value="MyGrandFather" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="160" width="140" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="_kLbvCBxBRiIv4xkO60t-5" value="// attrib&lt;br&gt;firstName&lt;br&gt;lastName&lt;br&gt;age&lt;br&gt;&lt;br&gt;// behaviors&lt;br&gt;drinkAlcohol" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" vertex="1" parent="_kLbvCBxBRiIv4xkO60t-4">
+          <mxGeometry y="29" width="140" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="_kLbvCBxBRiIv4xkO60t-12" value="Myself" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="430" width="140" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="_kLbvCBxBRiIv4xkO60t-13" value="&lt;br&gt;// behaviors&lt;br&gt;playMobileLegends&lt;br&gt;playChess" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" vertex="1" parent="_kLbvCBxBRiIv4xkO60t-12">
+          <mxGeometry y="29" width="140" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="_kLbvCBxBRiIv4xkO60t-15" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_kLbvCBxBRiIv4xkO60t-12" target="_kLbvCBxBRiIv4xkO60t-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Copyright (c) 2015, 2019, Gluon and/or its affiliates.
+  All rights reserved. Use is subject to license terms.
+
+  This file is available and licensed under the following license:
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions
+  are met:
+
+  - Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  - Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the distribution.
+  - Neither the name of Oracle Corporation nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+-->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="400.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.payrollsystem.controller.employee.ProfileController">
+    <children>
+        <AnchorPane maxHeight="-1.0" maxWidth="-1.0" minHeight="600.0" minWidth="900.0" VBox.vgrow="ALWAYS">
+            <children>
+                <ScrollPane layoutX="-25.0" layoutY="-33.0" prefHeight="600.0" prefWidth="900.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <content>
+                        <AnchorPane prefHeight="597.0" prefWidth="880.0">
+                            <children>
+                                <VBox prefHeight="597.0" prefWidth="897.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <HBox alignment="TOP_RIGHT">
+                                            <children>
+                                                <Label text="Employee Number">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_employeeNumber" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="10.0">
+                                            <children>
+                                                <Label text="Last Name">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_lastName" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="54.0">
+                                            <children>
+                                                <Label text="First Name">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_firstName" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="98.0">
+                                            <children>
+                                                <Label text="Birthday">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_birthday" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="142.0">
+                                            <children>
+                                                <Label text="Address">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_address" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="186.0">
+                                            <children>
+                                                <Label text="Phone Number">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_phoneNumber" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="230.0">
+                                            <children>
+                                                <Label text="SSS Number">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_sssNumber" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="274.0">
+                                            <children>
+                                                <Label text="Philhealth Number">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_philhealthNumber" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="318.0">
+                                            <children>
+                                                <Label text="TIN Number">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_tinNumber" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="362.0">
+                                            <children>
+                                                <Label text="PAGIBIG Number">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_pagibigNumber" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="406.0">
+                                            <children>
+                                                <Label text="Status">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_status" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="450.0">
+                                            <children>
+                                                <Label text="Position">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_position" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="494.0">
+                                            <children>
+                                                <Label text="Immediate Supervisor">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_immediateSupervisor" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="538.0">
+                                            <children>
+                                                <Label text="Rice Subsidy">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_riceSubsidy" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="582.0">
+                                            <children>
+                                                <Label text="Clothing Allowance">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_clothingAllowance" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="626.0">
+                                            <children>
+                                                <Label text="Phone Allowance">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_phoneAllowance" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="670.0">
+                                            <children>
+                                                <Label text="Basic Salary">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_basicSalary" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="714.0">
+                                            <children>
+                                                <Label text="Gross Semi Monthly Rate">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_grossSemiMonthlyRate" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+                                        <HBox alignment="TOP_RIGHT" layoutX="10.0" layoutY="758.0">
+                                            <children>
+                                                <Label text="Hourly Rate">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                    <HBox.margin>
+                                                        <Insets right="20.0" />
+                                                    </HBox.margin>
+                                                </Label>
+                                                <TextField fx:id="tf_hourlyRate" editable="false">
+                                                    <font>
+                                                        <Font size="20.0" />
+                                                    </font>
+                                                </TextField>
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets bottom="24.0" left="36.0" top="12.0" />
+                                            </VBox.margin>
+                                        </HBox>
+<!--                                        <HBox alignment="CENTER">-->
+<!--                                            <children>-->
+<!--                                                <Button mnemonicParsing="false" onAction="#saveClicked" text="Save" textAlignment="CENTER">-->
+<!--                                                    <font>-->
+<!--                                                        <Font size="20.0" />-->
+<!--                                                    </font>-->
+<!--                                                </Button>-->
+<!--                                                <Button layoutX="325.0" layoutY="10.0" mnemonicParsing="false" onAction="#modifyClicked" text="Modify" textAlignment="CENTER">-->
+<!--                                                    <font>-->
+<!--                                                        <Font size="20.0" />-->
+<!--                                                    </font>-->
+<!--                                                </Button>-->
+<!--                                            </children>-->
+<!--                                        </HBox>-->
+                                    </children>
+                                    <opaqueInsets>
+                                        <Insets />
+                                    </opaqueInsets>
+                           <padding>
+                              <Insets right="200.0" />
+                           </padding>
+                                </VBox>
+                            </children>
+                        </AnchorPane>
+                    </content>
+                </ScrollPane>
+            </children>
+        </AnchorPane>
+        <HBox alignment="BASELINE_LEFT" prefHeight="100.0" prefWidth="200.0">
+            <children>
+                <Label text="Navigation">
+                    <font>
+                        <Font name="Arial" size="20.0" />
+                    </font>
+                    <HBox.margin>
+                        <Insets right="6.0" />
+                    </HBox.margin>
+                </Label>
+                <Button mnemonicParsing="false" onAction="#profileClicked" text="Profile">
+                    <font>
+                        <Font name="Arial" size="20.0" />
+                    </font>
+                    <HBox.margin>
+                        <Insets right="6.0" />
+                    </HBox.margin>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#timesheetClicked" text="Timesheet">
+                    <font>
+                        <Font name="Arial" size="20.0" />
+                    </font>
+                    <HBox.margin>
+                        <Insets right="6.0" />
+                    </HBox.margin>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#leaveRequestClicked" text="Leave Request">
+                    <font>
+                        <Font name="Arial" size="20.0" />
+                    </font>
+                    <HBox.margin>
+                        <Insets right="6.0" />
+                    </HBox.margin>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#payslipClicked" text="Payslip">
+                    <font>
+                        <Font name="Arial" size="20.0" />
+                    </font>
+                    <HBox.margin>
+                        <Insets right="6.0" />
+                    </HBox.margin>
+                </Button>
+            <Region prefHeight="26.0" prefWidth="205.0" />
+                <Button layoutX="493.0" layoutY="10.0" mnemonicParsing="false" onAction="#logoutClicked" text="Logout">
+                    <font>
+                        <Font name="Arial" size="20.0" />
+                    </font>
+                </Button>
+            </children>
+            <padding>
+                <Insets bottom="6.0" />
+            </padding>
+            <VBox.margin>
+                <Insets left="6.0" />
+            </VBox.margin>
+        </HBox>
+    </children>
+</VBox>
