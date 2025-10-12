@@ -3,6 +3,8 @@ module com.example.payrollsystem {
     requires javafx.fxml;
     requires com.opencsv;
     requires lombok;
+    requires java.sql;
+    requires jbcrypt;
 
     exports com.example.payrollsystem.model;
     opens com.example.payrollsystem to javafx.fxml;
