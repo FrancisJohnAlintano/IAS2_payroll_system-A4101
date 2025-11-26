@@ -5,9 +5,9 @@ import java.sql.*;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-import com.example.payrollsystem.csv.CSVUtil;
+//import com.example.payrollsystem.csv.CSVUtil;
 import com.example.payrollsystem.model.CurrentUser;
-import com.example.payrollsystem.path.CSVFileNames;
+//import com.example.payrollsystem.path.CSVFileNames;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Alert;
@@ -23,8 +23,11 @@ public class LoginController {
     @FXML
     private TextField usernameField;
 
+    @FXML
+    public int EmployeeID;
 
-    private boolean verifyUser(String username, String pwd) throws SQLException {
+
+    public boolean verifyUser(String username, String pwd) throws SQLException {
 
         String DB_URL = "jdbc:sqlite:users.db";
         String sql = "SELECT EmployeeID, password FROM users WHERE username = ?";
@@ -36,11 +39,13 @@ public class LoginController {
             ResultSet rs = ps.executeQuery();
 
             if (rs.next()) {
-                int empNum = rs.getInt("EmployeeID");
+//                int empNum = rs.getInt("EmployeeID");
+                EmployeeID = rs.getInt("EmployeeID");
                 String dbPassword = rs.getString("password");
 
                 if (BCrypt.checkpw(pwd, dbPassword)) {
-                    CurrentUser.setEmployeeNumber(empNum);
+//                    CurrentUser.setEmployeeNumber(empNum);
+                    CurrentUser.setEmployeeNumber(EmployeeID);
                     return true;
                 }
 
@@ -53,7 +58,6 @@ public class LoginController {
         return false;
 
     }
-
 
     public void loginClicked(ActionEvent event) throws Exception {
         boolean isVerified = verifyUser(usernameField.getText(), pwdField.getText());
@@ -93,7 +97,7 @@ public class LoginController {
         }
     }
 
-    private boolean hasPayrollAdministratorRole(int EmployeeID) {
+    public boolean hasPayrollAdministratorRole(int EmployeeID) {
         String url = "jdbc:sqlite:users.db";
         String sql = "SELECT role FROM roles WHERE EmployeeID = ?";
 
@@ -113,7 +117,7 @@ public class LoginController {
         return false;
     }
 
-    private boolean hasHRAdministratorRole(int EmployeeID) {
+    public boolean hasHRAdministratorRole(int EmployeeID) {
         String url = "jdbc:sqlite:users.db";
         String sql = "SELECT role FROM roles WHERE EmployeeID = ?";
 
